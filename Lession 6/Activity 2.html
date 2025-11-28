@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Form with Grouped Formfields</title>
+	</head>
+	<body>
+		<form>
+			<fieldset>
+				<table>
+					<legend>Personal Information</legend>
+					<tr>
+						<th>
+							<label for="name">Name</label>
+						</th>
+						<td>
+							<input id="name" />
+						</td>
+					</tr>
+					<tr>
+						<th>
+							<label for="email">Email</label>
+						</th>
+						<td>
+							<input id="email" type="email" />
+						</td>
+					</tr>
+					<tr>
+						<th>
+							<label for="pswd">Password</label>
+						</th>
+						<td>
+							<input id="pswd" type="password" />
+						</td>
+					</tr>
+					<tr>
+						<th>Gender</th>
+						<td>
+							<input
+								type="radio"
+								name="gender"
+								value="female"
+								id="female"
+							/><label for="female">Female</label>
+							<input
+								type="radio"
+								name="gender"
+								value="male"
+								id="male"
+							/><label for="male">Male</label>
+						</td>
+					</tr>
+					<tr>
+						<th><label for="address">Address</label></th>
+						<td>
+							<textarea
+								id="address"
+								rows="4"
+								cols="50"
+							></textarea>
+						</td>
+					</tr>
+					<tr>
+						<th><label for="dob">Date of Birth</label></th>
+						<td><input type="date" id="dob" /></td>
+					</tr>
+				</table>
+				<fieldset>
+					<legend>Courses Enrolled</legend>
+					<table>
+						<tr>
+							<td>
+								<input
+									type="checkbox"
+									name="courses"
+									value="frontend"
+									id="frontend"
+								/><label for="frontend">Frontend</label><br />
+								<input
+									type="checkbox"
+									name="courses"
+									value="backend"
+									id="backend"
+								/><label for="backend">Backend</label><br />
+								<input
+									type="checkbox"
+									name="courses"
+									value="fullstack"
+									id="fullstack"
+								/><label for="fullstack">Fullstack</label>
+							</td>
+							<td>
+								<input
+									type="checkbox"
+									name="courses"
+									value="mobileapps"
+									id="mobileapps"
+								/><label for="mobileapps">Mobile Apps</label
+								><br />
+								<input
+									type="checkbox"
+									name="courses"
+									value="ai"
+									id="ai"
+								/><label for="ai">AI</label><br />
+								<input
+									type="checkbox"
+									name="courses"
+									value="devops"
+									id="devops"
+								/><label for="devops">DevOps Tools</label>
+							</td>
+						</tr>
+					</table>
+				</fieldset>
+			</fieldset>
+			<input type="submit" value="Register" />
+		</form>
+	</body>
+</html>

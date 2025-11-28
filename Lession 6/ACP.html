@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Forms ACP</title>
+	</head>
+	<body>
+		<form>
+			<fieldset>
+				<legend>Personal Information</legend>
+				<table>
+					<tr>
+						<td>
+							<table>
+								<tr>
+									<th>
+										<label for="name">Name</label>
+									</th>
+									<td>
+										<input id="name" />
+									</td>
+								</tr>
+								<tr>
+									<th>
+										<label for="email">Email</label>
+									</th>
+									<td>
+										<input id="email" type="email" />
+									</td>
+								</tr>
+								<tr>
+									<th>
+										<label for="dob">Date of Birth</label>
+									</th>
+									<td><input type="date" id="dob" /></td>
+								</tr>
+								<tr>
+									<th>
+										<label for="pswd">Password</label>
+									</th>
+									<td>
+										<input id="pswd" type="password" />
+									</td>
+								</tr>
+								<tr>
+									<th><label for="gender">Gender</label></th>
+									<td>
+										<select name="gender" id="gender">
+											<option value="female">
+												Female
+											</option>
+											<option value="male">Male</option>
+											<option value="na">
+												Prefer not to say
+											</option>
+										</select>
+									</td>
+								</tr>
+							</table>
+						</td>
+						<td>
+							<fieldset>
+								<legend>
+									<label for="profile_pic"
+										>Profile Image</label
+									>
+								</legend>
+								<input
+									type="file"
+									id="profile_pic"
+									accept="image/*"
+								/>
+							</fieldset>
+						</td>
+					</tr>
+				</table>
+			</fieldset>
+			<fieldset>
+				<legend>Location details</legend>
+				<table>
+					<tr>
+						<th><label for="address">Address</label></th>
+						<td>
+							<textarea
+								id="address"
+								rows="4"
+								cols="50"
+							></textarea>
+						</td>
+					</tr>
+					<tr>
+						<th><label for="state">State/UT</label></th>
+						<td>
+							<select name="state" id="state">
+								<optgroup label="States">
+									<option value="Andhra Pradesh">
+										Andhra Pradesh
+									</option>
+									<option value="Arunachal Pradesh">
+										Arunachal Pradesh
+									</option>
+									<option value="Assam">Assam</option>
+									<option value="Bihar">Bihar</option>
+									<option value="Chhattisgarh">
+										Chhattisgarh
+									</option>
+									<option value="Goa">Goa</option>
+									<option value="Gujarat">Gujarat</option>
+									<option value="Haryana">Haryana</option>
+									<option value="Himachal Pradesh">
+										Himachal Pradesh
+									</option>
+									<option value="Jharkhand">Jharkhand</option>
+									<option value="Karnataka">Karnataka</option>
+									<option value="Kerala">Kerala</option>
+									<option value="Madhya Pradesh">
+										Madhya Pradesh
+									</option>
+									<option value="Maharashtra">
+										Maharashtra
+									</option>
+									<option value="Manipur">Manipur</option>
+									<option value="Meghalaya">Meghalaya</option>
+									<option value="Mizoram">Mizoram</option>
+									<option value="Nagaland">Nagaland</option>
+									<option value="Odisha">Odisha</option>
+									<option value="Punjab">Punjab</option>
+									<option value="Rajasthan">Rajasthan</option>
+									<option value="Sikkim">Sikkim</option>
+									<option value="Tamil Nadu">
+										Tamil Nadu
+									</option>
+									<option value="Telangana">Telangana</option>
+									<option value="Tripura">Tripura</option>
+									<option value="Uttar Pradesh">
+										Uttar Pradesh
+									</option>
+									<option value="Uttarakhand">
+										Uttarakhand
+									</option>
+									<option value="West Bengal">
+										West Bengal
+									</option>
+								</optgroup>
+								<optgroup label="UTs">
+									<option value="Andaman and Nicobar Islands">
+										Andaman and Nicobar Islands
+									</option>
+									<option value="Chandigarh">
+										Chandigarh
+									</option>
+									<option
+										value="Dadra and Nagar Haveli and Daman and Diu"
+									>
+										Dadra and Nagar Haveli and Daman and Diu
+									</option>
+									<option value="Jammu and Kashmir">
+										Jammu and Kashmir
+									</option>
+									<option value="Ladakh">Ladakh</option>
+									<option value="Lakshadweep">
+										Lakshadweep
+									</option>
+									<option value="Delhi">Delhi</option>
+									<option value="Puducherry">
+										Puducherry
+									</option>
+								</optgroup>
+							</select>
+						</td>
+					</tr>
+				</table>
+			</fieldset>
+			<fieldset>
+				<legend>Courses Enrolled</legend>
+				<table>
+					<tr>
+						<td>
+							<input
+								type="checkbox"
+								name="courses"
+								value="frontend"
+								id="frontend"
+							/><label for="frontend">Frontend</label><br />
+							<input
+								type="checkbox"
+								name="courses"
+								value="backend"
+								id="backend"
+							/><label for="backend">Backend</label>
+						</td>
+						<td>
+							<input
+								type="checkbox"
+								name="courses"
+								value="fullstack"
+								id="fullstack"
+							/><label for="fullstack">Fullstack</label><br />
+							<input
+								type="checkbox"
+								name="courses"
+								value="mobileapps"
+								id="mobileapps"
+							/><label for="mobileapps">Mobile Apps</label>
+						</td>
+						<td>
+							<input
+								type="checkbox"
+								name="courses"
+								value="ai"
+								id="ai"
+							/><label for="ai">AI</label><br />
+							<input
+								type="checkbox"
+								name="courses"
+								value="devops"
+								id="devops"
+							/><label for="devops">DevOps Tools</label>
+						</td>
+					</tr>
+				</table>
+			</fieldset>
+			<input type="submit" value="Register" />
+		</form>
+	</body>
+</html>
